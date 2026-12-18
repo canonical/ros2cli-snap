@@ -133,7 +133,6 @@
       <exec_depend>wiimote_msgs</exec_depend>
       <!-- srvs  -->
       <exec_depend>cob_srvs</exec_depend>
-      <exec_depend>mocap4r2_marker_viz_srvs</exec_depend>
       <exec_depend>qb_softhand_industry_srvs</exec_depend>
       <exec_depend>std_srvs</exec_depend>
 </package>
